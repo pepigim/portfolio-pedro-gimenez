@@ -32,9 +32,13 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
+
+# local python env used to generate the EN CV PDF
+.cvgen-venv
 
 # typescript
 *.tsbuildinfo
