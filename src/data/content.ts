@@ -80,6 +80,7 @@ export interface Content {
     subheading: string;
     emailLabel: string;
     phoneLabel: string;
+    copiedLabel: string;
   };
   footer: string;
 }
@@ -266,6 +267,7 @@ export const contentByLang: Record<Lang, Content> = {
       subheading: "¿Tenés una oportunidad o un proyecto en mente? Escribime.",
       emailLabel: "Email",
       phoneLabel: "WhatsApp",
+      copiedLabel: "Copiado",
     },
     footer: "Diseñado y desarrollado por Pedro Gimenez.",
   },
@@ -442,6 +444,7 @@ export const contentByLang: Record<Lang, Content> = {
       subheading: "Have an opportunity or a project in mind? Get in touch.",
       emailLabel: "Email",
       phoneLabel: "WhatsApp",
+      copiedLabel: "Copied",
     },
     footer: "Designed and developed by Pedro Gimenez.",
   },
