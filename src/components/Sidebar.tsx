@@ -80,7 +80,7 @@ export function Sidebar() {
         </div>
       </div>
       {mobileOpen && (
-        <div className="lg:hidden fixed inset-0 z-30 bg-[var(--background)] pt-16 px-6">
+        <div className="lg:hidden fixed inset-0 z-30 bg-[var(--background)] pt-16 px-6 flex flex-col">
           <nav className="flex flex-col gap-1 mt-4">
             {navItems.map((item) => (
               <a
@@ -95,6 +95,32 @@ export function Sidebar() {
               </a>
             ))}
           </nav>
+
+          <div className="mt-auto pb-10 flex flex-col gap-5">
+            <a
+              href={cvHref}
+              download={cvFileName}
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border)] px-4 py-3 text-sm font-medium hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
+            >
+              <DownloadIcon className="w-4 h-4" />
+              {content.hero.ctaDownloadCv}
+            </a>
+
+            <div className="flex items-center justify-center gap-3">
+              <SocialLink href={`mailto:${socials.email}`} label="Email">
+                <MailIcon className="w-[18px] h-[18px]" />
+              </SocialLink>
+              <SocialLink href={socials.phoneHref} label="WhatsApp">
+                <WhatsAppIcon className="w-[18px] h-[18px]" />
+              </SocialLink>
+              <SocialLink href={socials.github} label="GitHub">
+                <GitHubIcon className="w-[18px] h-[18px]" />
+              </SocialLink>
+              <SocialLink href={socials.linkedin} label="LinkedIn">
+                <LinkedInIcon className="w-[18px] h-[18px]" />
+              </SocialLink>
+            </div>
+          </div>
         </div>
       )}
 
@@ -152,7 +178,7 @@ export function Sidebar() {
             {content.hero.ctaDownloadCv}
           </a>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center justify-center gap-3">
             <SocialLink href={`mailto:${socials.email}`} label="Email">
               <MailIcon className="w-[18px] h-[18px]" />
             </SocialLink>
